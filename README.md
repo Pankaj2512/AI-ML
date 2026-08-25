@@ -14,18 +14,11 @@ Welcome to the **AI-ML** repository curated by **Pankaj Kumar**. This repository
 
 ---
 
-## 📑 Orientation Session
-
-- 📂 **[`orientation/`](./orientation/)**:
-  - 📄 **[AI_Orientation.pdf](./orientation/AI_Orientation.pdf)**: 16:9 widescreen presentation deck.
-  - 🌐 **[AI_Orientation.html](./orientation/AI_Orientation.html)**: Interactive slide deck view.
-
----
-
 ## 📚 Curriculum & Modules Roadmap
 
 | # | Module Folder | Description |
 | :---: | :--- | :--- |
+| **00** | 📁 **[`00_Orientation`](./00_Orientation/)** | Program orientation, goals, roadmap overview, and presentation slide deck (`AI_Orientation.pdf`). |
 | **01** | 📁 **[`01_Basic_Info_About_AI`](./01_Basic_Info_About_AI/)** | Foundations of AI/ML/DL, taxonomy, generative vs discriminative models, and ecosystem setup. |
 | **02** | 📁 **[`02_Neural_Network`](./02_Neural_Network/)** | Mathematical foundations of ANNs, backpropagation, activations, loss functions & optimizers. |
 | **03** | 📁 **[`03_Transformer`](./03_Transformer/)** | Self-Attention mechanisms, Multi-Head Attention, RoPE, Positional Embeddings, and KV Cache. |
