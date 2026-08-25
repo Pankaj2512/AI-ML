@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Orientation - Pankaj Kumar</title>
+    <style>
+        @page {
+            size: 16in 9in;
+            margin: 0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html, body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            min-height: 100vh;
+            page-break-after: always;
+            page-break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 8vw 10vw;
+            background-color: #000000;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        /* Slide 1: Title */
+        .slide-title-page {
+            justify-content: center;
+        }
+        .slide-title-page h1 {
+            font-size: 5.5vw;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+
+        /* Content Slides */
+        .slide-content {
+            justify-content: flex-start;
+            padding-top: 9vw;
+        }
+        .slide-heading {
+            font-size: 4.8vw;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+            margin-bottom: 3.5vw;
+            line-height: 1.1;
+        }
+        .slide-heading-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3.5vw;
+        }
+        .slide-heading-row .heading-name {
+            font-size: 2.6vw;
+            font-weight: 600;
+            color: #ffffff;
+            letter-spacing: -0.02em;
+        }
+        .slide-heading-row .heading-social {
+            font-size: 2.2vw;
+            font-weight: 500;
+            color: #ffffff;
+            letter-spacing: -0.01em;
+        }
+
+        .bullet-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .bullet-list > li {
+            position: relative;
+            padding-left: 3.2vw;
+            font-size: 2.4vw;
+            font-weight: 400;
+            line-height: 1.65;
+            color: #f4f4f5;
+            margin-bottom: 1.6vw;
+            letter-spacing: -0.01em;
+        }
+        .bullet-list > li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #ffffff;
+            font-size: 2.8vw;
+            line-height: 1.5;
+        }
+        .bullet-list .nested-list {
+            list-style: none;
+            padding-left: 3.6vw;
+            margin-top: 0.6vw;
+            margin-bottom: 0.6vw;
+        }
+        .bullet-list .nested-list > li {
+            position: relative;
+            padding-left: 2.5vw;
+            font-size: 2.1vw;
+            font-weight: 400;
+            line-height: 1.6;
+            color: #e4e4e7;
+            margin-bottom: 1vw;
+        }
+        .bullet-list .nested-list > li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #d4d4d8;
+            font-size: 2.4vw;
+        }
+
+        /* Slide 6: Centered Questions */
+        .slide-center {
+            justify-content: center;
+        }
+        .slide-center h1 {
+            font-size: 5vw;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1 -->
+    <section class="slide slide-title-page" id="slide-1">
+        <h1>AI Orientation</h1>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide slide-content" id="slide-2">
+        <h2 class="slide-heading">Goals</h2>
+        <ul class="bullet-list">
+            <li>Understand what’s really going in this field, how to adapt</li>
+            <li>Understand how LLMs actually work</li>
+            <li>New trends in AI Engineering</li>
+            <li>How to be up to date, with new things coming everyday</li>
+        </ul>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide slide-content" id="slide-3">
+        <h2 class="slide-heading" style="margin-bottom: 1vw;">About Me</h2>
+        <div class="slide-heading-row">
+            <div class="heading-name">Pankaj Kumar</div>
+            <div class="heading-social">GitHub - @Pankaj2512</div>
+        </div>
+        <ul class="bullet-list">
+            <li>AI and Automation Engineer at State Street</li>
+            <li>Building & Scaling AI Agents, LLM Workflows, and Intelligent Automation</li>
+            <li>Repository: github.com/Pankaj2512/AI-ML</li>
+        </ul>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide slide-content" id="slide-4">
+        <h2 class="slide-heading">Things to do</h2>
+        <ul class="bullet-list">
+            <li>Basic Python</li>
+            <li>Have a colab account ready</li>
+            <li>Look at different models available in the market today, explore them</li>
+            <li>Will try to not keep as much math, if any will be done with intuitions</li>
+        </ul>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide slide-content" id="slide-5">
+        <h2 class="slide-heading">Extras</h2>
+        <ul class="bullet-list">
+            <li>Free stuff you can try:
+                <ul class="nested-list">
+                    <li>Opencode</li>
+                    <li>Gemini CLI</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide slide-center" id="slide-6">
+        <h1>Questions</h1>
+    </section>
+
+</body>
+</html>
