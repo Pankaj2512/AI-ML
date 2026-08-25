@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Networks from Scratch - Pankaj Kumar</title>
+    <style>
+        @page { size: 16in 9in; margin: 0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            min-height: 100vh;
+            page-break-after: always;
+            page-break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding: 5vw 8vw;
+            background-color: #000000;
+            position: relative;
+            box-sizing: border-box;
+        }
+        .slide-title-page { justify-content: center; }
+        .accent-bar { width: 6vw; height: 0.4vw; background: #38bdf8; margin-bottom: 2vw; border-radius: 4px; }
+        h1.main-title { font-size: 4.5vw; font-weight: 700; color: #ffffff; line-height: 1.15; margin-bottom: 1.2vw; }
+        .subtitle { font-size: 1.8vw; color: #94a3b8; line-height: 1.4; }
+        .author-box { margin-top: 5vw; }
+        .author-name { font-size: 1.5vw; font-weight: 600; color: #ffffff; }
+        .author-role { font-size: 1.2vw; color: #64748b; margin-top: 0.4vw; }
+
+        h2.slide-heading { font-size: 3.8vw; font-weight: 700; color: #ffffff; margin-bottom: 0.8vw; }
+        .slide-desc { font-size: 1.6vw; color: #94a3b8; margin-bottom: 2.5vw; line-height: 1.5; }
+
+        .card-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2vw; margin-top: 1vw; }
+        .card-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.8vw; margin-top: 1vw; }
+        .card-grid-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5vw; margin-top: 1vw; }
+
+        .card {
+            background: #090a0f;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 1.8vw 2vw;
+        }
+        .card.accent-blue { border-color: #0284c7; }
+        .card.accent-purple { border-color: #7c3aed; }
+        .card.accent-red { border-color: #dc2626; }
+        .card.accent-green { border-color: #10b981; }
+        
+        .card-title { font-size: 1.6vw; font-weight: 600; color: #38bdf8; margin-bottom: 0.8vw; }
+        .card-title.purple { color: #c084fc; }
+        .card-title.red { color: #f87171; }
+        .card-title.green { color: #4ade80; }
+        .card-text { font-size: 1.25vw; color: #cbd5e1; line-height: 1.6; }
+        
+        .list-unstyled { list-style: none; }
+        .list-unstyled li {
+            position: relative;
+            padding-left: 1.8vw;
+            font-size: 1.3vw;
+            color: #cbd5e1;
+            margin-bottom: 1vw;
+            line-height: 1.5;
+        }
+        .list-unstyled li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #38bdf8;
+            font-size: 1.6vw;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1 -->
+    <section class="slide slide-title-page">
+        <div class="accent-bar"></div>
+        <h1 class="main-title">Neural Networks from Scratch</h1>
+        <div class="subtitle">Mathematical Foundations, Activations, Backpropagation & Optimizers</div>
+        <div class="author-box">
+            <div class="author-name">Pankaj Kumar</div>
+            <div class="author-role">AI & Automation Engineer | State Street &bull; github.com/Pankaj2512/AI-ML</div>
+        </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+        <h2 class="slide-heading">From Deterministic Rules to Learned Patterns</h2>
+        <div class="slide-desc">Why classical programming logic fails at high dimensionality and how machine learning solves it.</div>
+        <div class="card-grid-2">
+            <div class="card accent-red">
+                <div class="card-title red">Traditional Software Logic</div>
+                <div class="slide-desc" style="font-size: 1.1vw; margin-bottom: 1vw;">Input Data + Hardcoded Rules &rarr; Output Answers</div>
+                <ul class="list-unstyled">
+                    <li>Humans must manually anticipate every possible state.</li>
+                    <li>Deterministic conditional trees (if/else, switch case).</li>
+                    <li>Breaks completely when facing ambiguous sensory inputs.</li>
+                    <li>Example: Manually writing rules to classify handwritten digits.</li>
+                </ul>
+            </div>
+            <div class="card accent-blue">
+                <div class="card-title">Machine Learning Paradigm</div>
+                <div class="slide-desc" style="font-size: 1.1vw; margin-bottom: 1vw;">Input Data + Output Answers &rarr; Learned Model Rules</div>
+                <ul class="list-unstyled">
+                    <li>Algorithm automatically discovers patterns from data.</li>
+                    <li>Learns a parameterized continuous function <em>f(x; &theta;)</em>.</li>
+                    <li>Generalizes gracefully across novel, unseen test samples.</li>
+                    <li>Enables solutions for vision, language, speech, and reasoning.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Simplest Estimator: Linear Fitting</h2>
+        <div class="slide-desc">Before multi-layer networks, consider finding the relationship y = wx + b automatically.</div>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">Linear Regression as a 1-Neuron System:</div>
+            <p class="card-text" style="font-size: 1.35vw; margin-bottom: 0.5vw;">Given house size <em>x</em> and price <em>y</em>: <code>Price &approx; (w * Size) + b</code></p>
+            <p class="card-text" style="color: #94a3b8;">Example: 1,000 sq ft &rarr; $200,000 | 2,000 sq ft &rarr; $400,000 | 2,500 sq ft &rarr; ?</p>
+            <p class="card-text" style="color: #4ade80; font-weight: 600; margin-top: 0.4vw;">Optimal weights found: w = 200 ($/sq ft), b = 0 &rarr; Prediction: $500,000</p>
+        </div>
+        <div class="card accent-purple">
+            <div class="card-title purple">Core Question of Machine Learning:</div>
+            <p class="card-text" style="font-size: 1.35vw;">How does a computer discover optimal weights without human intervention?</p>
+            <p class="card-text" style="color: #94a3b8; margin-top: 0.5vw;">Answer: Random initialization &rarr; calculate loss &rarr; step downhill against gradient.</p>
+        </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+        <h2 class="slide-heading">Anatomy of the Artificial Neuron (Perceptron)</h2>
+        <div class="slide-desc">The atomic building block of all deep neural networks is an affine transformation followed by non-linearity.</div>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">Neuron Output Equation:</div>
+            <p class="card-text" style="font-size: 1.6vw; font-family: monospace; color: #ffffff;">&ycirc; = &sigma;( w<sup>T</sup>x + b ) = &sigma;( &sum; w<sub>i</sub>x<sub>i</sub> + b )</p>
+        </div>
+        <div class="card-grid-4">
+            <div class="card">
+                <div class="card-title">1. Inputs (x<sub>i</sub>)</div>
+                <div class="card-text">Numerical feature values (pixels, tokens, tabular columns).</div>
+            </div>
+            <div class="card">
+                <div class="card-title">2. Weights (w<sub>i</sub>)</div>
+                <div class="card-text">Learnable parameters representing importance of each input signal.</div>
+            </div>
+            <div class="card">
+                <div class="card-title">3. Bias (b)</div>
+                <div class="card-text">Learnable scalar threshold shifting the decision plane independently.</div>
+            </div>
+            <div class="card">
+                <div class="card-title purple">4. Activation (&sigma;)</div>
+                <div class="card-text">Non-linear function shaping the linear pre-activation sum z.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Linearity Collapse Problem</h2>
+        <div class="slide-desc">Why stacking multiple linear layers without activation functions provides zero additional power.</div>
+        <div class="card accent-red" style="margin-bottom: 1.5vw;">
+            <div class="card-title red">Mathematical Proof of Linear Collapse:</div>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw; margin-bottom: 0.4vw;">Layer 1: h = W<sub>1</sub>x + b<sub>1</sub></p>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw; margin-bottom: 0.4vw;">Layer 2: y = W<sub>2</sub>h + b<sub>2</sub> = W<sub>2</sub>(W<sub>1</sub>x + b<sub>1</sub>) + b<sub>2</sub></p>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw; margin-bottom: 0.4vw;">Expanded: y = (W<sub>2</sub>W<sub>1</sub>)x + (W<sub>2</sub>b<sub>1</sub> + b<sub>2</sub>)</p>
+            <p class="card-text" style="font-family: monospace; font-size: 1.3vw; color: #4ade80; font-weight: 600;">Simplified: y = W'x + b' (where W' = W<sub>2</sub>W<sub>1</sub>, b' = W<sub>2</sub>b<sub>1</sub> + b<sub>2</sub>)</p>
+        </div>
+        <div class="card accent-purple">
+            <div class="card-title purple">Core Takeaway:</div>
+            <p class="card-text">A neural network with 100 consecutive linear layers is mathematically identical to a single 1-layer matrix multiplication. Non-linear activation functions are strictly required to create curved decision boundaries.</p>
+        </div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide">
+        <h2 class="slide-heading">Universal Approximation Theorem</h2>
+        <div class="slide-desc">How non-linear activations unlock the ability to model any continuous mathematical function.</div>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">Cybenko (1989) & Hornik (1991) Theorem:</div>
+            <div class="card-text" style="font-size: 1.35vw;">
+                A feedforward network with at least one non-linear hidden layer and sufficient neurons can approximate any continuous function on compact subsets of &reals;<sup>n</sup> to arbitrary precision &epsilon; > 0.
+            </div>
+        </div>
+        <div class="card-grid-3">
+            <div class="card">
+                <div class="card-title">1. Bending Space</div>
+                <div class="card-text">Activations warp and fold coordinate space to separate non-linearly separable classes.</div>
+            </div>
+            <div class="card">
+                <div class="card-title">2. Compositional Depth</div>
+                <div class="card-text">Deep layers learn feature hierarchies (edges &rarr; textures &rarr; parts &rarr; semantic objects).</div>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">3. Gradient Flow</div>
+                <div class="card-text">Well-designed activations allow error signals to propagate back without dying or exploding.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Activation Function Spectrum</h2>
+        <div class="card-grid-2">
+            <div class="card accent-blue">
+                <div class="card-title">Sigmoid & Tanh (Classic)</div>
+                <p class="card-text"><strong>Sigmoid:</strong> &sigma;(z) = 1 / (1 + e<sup>-z</sup>) [Outputs (0, 1)]</p>
+                <p class="card-text" style="margin-top: 0.4vw;"><strong>Tanh:</strong> tanh(z) = (e<sup>z</sup> - e<sup>-z</sup>) / (e<sup>z</sup> + e<sup>-z</sup>) [Outputs (-1, 1)]</p>
+                <p class="card-text" style="color: #f87171; margin-top: 0.6vw;">Limitation: Vanishing gradients when saturated.</p>
+            </div>
+            <div class="card accent-green">
+                <div class="card-title green">ReLU (Deep Learning Standard)</div>
+                <p class="card-text"><strong>Formula:</strong> ReLU(z) = max(0, z)</p>
+                <p class="card-text" style="margin-top: 0.4vw;">Derivative is exactly 1 for all z > 0 (prevents vanishing gradients).</p>
+                <p class="card-text" style="color: #4ade80; margin-top: 0.6vw;">Enabled deep 50-100+ layer architectures.</p>
+            </div>
+        </div>
+        <div class="card accent-purple" style="margin-top: 1.5vw;">
+            <div class="card-title purple">Modern LLM Activations: GELU & SwiGLU</div>
+            <p class="card-text"><strong>GELU:</strong> Smooth non-zero gradient for negative values, used in BERT & GPT-style transformers.</p>
+            <p class="card-text" style="margin-top: 0.4vw;"><strong>SwiGLU:</strong> Gated product activation used in LLaMA, Mistral, and Claude for superior pre-training convergence.</p>
+        </div>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="slide">
+        <h2 class="slide-heading">Objective Loss Functions</h2>
+        <div class="card-grid-2">
+            <div class="card accent-blue">
+                <div class="card-title">Mean Squared Error (MSE)</div>
+                <p class="card-text" style="font-family: monospace;">L_MSE = (1/N) * &sum;(y<sub>i</sub> - &ycirc;<sub>i</sub>)<sup>2</sup></p>
+                <ul class="list-unstyled" style="margin-top: 1vw;">
+                    <li>Used for continuous regression tasks.</li>
+                    <li>Penalizes large outlier errors quadratically.</li>
+                </ul>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">Cross-Entropy Loss (Log Loss)</div>
+                <p class="card-text" style="font-family: monospace;">L_CE = -(1/N) * &sum; y<sub>i</sub> * log(p<sub>i</sub>)</p>
+                <ul class="list-unstyled" style="margin-top: 1vw;">
+                    <li>Standard for classification & LLM token prediction.</li>
+                    <li>Maximizes likelihood of the true label token.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="card" style="margin-top: 1.5vw; border-color: #38bdf8;">
+            <strong style="color: #38bdf8; font-size: 1.3vw;">Key Principle:</strong>
+            <span class="card-text"> The loss gradient &nabla;<sub>&theta;</sub>L points uphill towards greater error. By stepping in the opposite direction (-&nabla;<sub>&theta;</sub>L), the network iteratively converges to optimal parameters.</span>
+        </div>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="slide">
+        <h2 class="slide-heading">Backpropagation: Credit Assignment via Chain Rule</h2>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">The Calculus Chain Rule:</div>
+            <p class="card-text" style="font-size: 1.5vw; font-family: monospace;">&part;Loss / &part;w<sub>i</sub> = (&part;Loss / &part;a) &bull; (&part;a / &part;z) &bull; (&part;z / &part;w<sub>i</sub>)</p>
+        </div>
+        <div class="card-grid-3">
+            <div class="card">
+                <div class="card-title">1. Output Delta</div>
+                <div class="card-text">Calculate error &delta;<sub>L</sub> = &part;Loss / &part;z<sub>L</sub> at final output layer.</div>
+            </div>
+            <div class="card">
+                <div class="card-title">2. Backward Recursion</div>
+                <div class="card-text">Propagate error backward: &delta;<sub>l</sub> = (W<sub>l+1</sub><sup>T</sup> &delta;<sub>l+1</sub>) &odot; &sigma;'(z<sub>l</sub>).</div>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">3. Weight Gradients</div>
+                <div class="card-text">Compute exact parameter updates in linear <em>O(N)</em> time across all layers.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 10 -->
+    <section class="slide">
+        <h2 class="slide-heading">Gradient Descent & Learning Rate Dynamics</h2>
+        <div class="card-grid-3">
+            <div class="card accent-red">
+                <div class="card-title red">Learning Rate Too Low</div>
+                <p class="card-text"><code>&eta; = 0.00001</code></p>
+                <ul class="list-unstyled" style="margin-top: 1vw;">
+                    <li>Tiny parameter steps.</li>
+                    <li>Extremely slow convergence.</li>
+                    <li>Trapped in poor local minima.</li>
+                </ul>
+            </div>
+            <div class="card accent-green">
+                <div class="card-title green">Optimal Learning Rate</div>
+                <p class="card-text"><code>&eta; = 0.001 (with warmup)</code></p>
+                <ul class="list-unstyled" style="margin-top: 1vw;">
+                    <li>Steady descent.</li>
+                    <li>Settles smoothly into low error valleys.</li>
+                    <li>Optimal validation generalization.</li>
+                </ul>
+            </div>
+            <div class="card accent-red">
+                <div class="card-title red">Learning Rate Too High</div>
+                <p class="card-text"><code>&eta; = 1.0</code></p>
+                <ul class="list-unstyled" style="margin-top: 1vw;">
+                    <li>Overshoots valleys.</li>
+                    <li>Wild loss oscillations.</li>
+                    <li>Exploding gradients & NaN errors.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 11 -->
+    <section class="slide">
+        <h2 class="slide-heading">Modern Optimizers: From SGD to AdamW</h2>
+        <div class="card-grid-2">
+            <div class="card">
+                <div class="card-title">SGD with Momentum</div>
+                <p class="card-text"><code>v<sub>t</sub> = &beta;v<sub>t-1</sub> + (1 - &beta;)&nabla;L</code></p>
+                <p class="card-text" style="margin-top: 0.5vw; color: #94a3b8;">Accumulates velocity in consistent directions, dampening high-frequency oscillations.</p>
+            </div>
+            <div class="card">
+                <div class="card-title purple">Adam (Adaptive Moment)</div>
+                <p class="card-text">Tracks 1st moment (mean) and 2nd moment (uncentered variance).</p>
+                <p class="card-text" style="margin-top: 0.5vw; color: #94a3b8;">Automatically scales learning rate independently for each parameter.</p>
+            </div>
+        </div>
+        <div class="card accent-green" style="margin-top: 1.5vw;">
+            <div class="card-title green">AdamW: The Gold Standard for LLMs</div>
+            <p class="card-text">Loshchilov & Hutter (2019) decoupled weight decay directly from gradient updates, fixing original Adam's L2 decay flaw. All frontier foundation models (GPT-4, LLaMA 3, Claude) train with AdamW.</p>
+        </div>
+    </section>
+
+    <!-- Slide 12 -->
+    <section class="slide">
+        <h2 class="slide-heading">The PyTorch Training Loop Lifecycle</h2>
+        <div class="card accent-blue">
+            <div style="display: flex; flex-direction: column; gap: 1vw;">
+                <div><strong style="color: #38bdf8;">Step 1 | Forward Pass:</strong> <code style="color: #4ade80;">y_pred = model(x_batch)</code> &mdash; Compute predictions across layers.</div>
+                <div><strong style="color: #38bdf8;">Step 2 | Loss Evaluation:</strong> <code style="color: #4ade80;">loss = criterion(y_pred, y_true)</code> &mdash; Measure prediction error.</div>
+                <div><strong style="color: #38bdf8;">Step 3 | Zero Gradients:</strong> <code style="color: #4ade80;">optimizer.zero_grad()</code> &mdash; Clear stale accumulated gradients.</div>
+                <div><strong style="color: #38bdf8;">Step 4 | Backward Pass:</strong> <code style="color: #4ade80;">loss.backward()</code> &mdash; Autograd computes &part;Loss/&part;W.</div>
+                <div><strong style="color: #38bdf8;">Step 5 | Parameter Step:</strong> <code style="color: #4ade80;">optimizer.step()</code> &mdash; Update weights using optimizer updates.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 13 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Scaling Continuum: XOR to 1 Trillion Parameters</h2>
+        <div class="card-grid-3">
+            <div class="card">
+                <div class="card-title">2-Layer XOR Network</div>
+                <h3 style="color: #ffffff; font-size: 1.5vw; margin: 0.5vw 0;">~20 Parameters</h3>
+                <ul class="list-unstyled">
+                    <li>2 inputs &rarr; 4 hidden &rarr; 1 output.</li>
+                    <li>Solves non-linear XOR problem.</li>
+                    <li>Trains in 0.01 sec on CPU.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-title">ResNet-50 (Vision)</div>
+                <h3 style="color: #ffffff; font-size: 1.5vw; margin: 0.5vw 0;">~25 Million Parameters</h3>
+                <ul class="list-unstyled">
+                    <li>50 conv layers + residual skips.</li>
+                    <li>Superhuman ImageNet vision.</li>
+                    <li>Trains on 8 GPUs in hours.</li>
+                </ul>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">GPT-4 / LLaMA 3.1 405B</div>
+                <h3 style="color: #ffffff; font-size: 1.5vw; margin: 0.5vw 0;">~400B - 1.8 Trillion</h3>
+                <ul class="list-unstyled">
+                    <li>128+ Transformer decoder layers.</li>
+                    <li>Trained on 15T tokens.</li>
+                    <li>Trains across 16,000+ GPUs.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 14 -->
+    <section class="slide">
+        <h2 class="slide-heading">Key Takeaways: The 4 Pillars of Deep Learning</h2>
+        <div class="card-grid-2">
+            <div class="card accent-blue">
+                <div class="card-title">1. Architecture (Representation)</div>
+                <div class="card-text">Stacking affine transformations with non-linear activation functions (ReLU, GELU, SwiGLU) creates high-dimensional function approximators.</div>
+            </div>
+            <div class="card accent-blue">
+                <div class="card-title">2. Objective Loss (Feedback)</div>
+                <div class="card-text">Loss functions (MSE, Cross-Entropy) map prediction errors into a single scalar value that guides the learning trajectory downhill.</div>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">3. Backpropagation (Credit)</div>
+                <div class="card-text">The chain rule allows exact partial derivatives &part;Loss/&part;W to be calculated across all layers in linear O(N) computational time.</div>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">4. Optimization (Descent)</div>
+                <div class="card-text">Optimizers (AdamW, SGD) step parameters downhill against the loss gradient to achieve minimal error and high generalization.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 15 -->
+    <section class="slide slide-title-page">
+        <h1 class="main-title" style="font-size: 4.5vw;">Questions & Discussion</h1>
+        <div class="subtitle" style="color: #38bdf8; margin-top: 1vw;">Next Module: 03_Transformer - Self-Attention, Multi-Head Attention & KV Cache</div>
+        <div class="author-box" style="margin-top: 4vw;">
+            <div class="author-role" style="font-size: 1.3vw; color: #94a3b8;">github.com/Pankaj2512/AI-ML | Curated by Pankaj Kumar</div>
+        </div>
+    </section>
+
+</body>
+</html>
