@@ -4,10 +4,11 @@ This module establishes the foundational principles of Artificial Intelligence, 
 
 ---
 
-## 📑 Slide Deck & Presentation
+## 📑 Slide Deck & Resources
 
 - 📄 **[Basic_Info_About_AI.pdf](./Basic_Info_About_AI.pdf)**: 16:9 widescreen presentation deck.
 - 🌐 **[Basic_Info_About_AI.html](./Basic_Info_About_AI.html)**: Interactive browser slide deck.
+- 🧊 **[LLM 3D Visualization](./LLM_Visualization/)**: Interactive 3D visualizer of Transformer layers & tensor mechanics ([Direct Link](https://bbycroft.net/llm)).
 - ⚙️ **[build_presentation.py](./build_presentation.py)**: Python generator script.
 
 ---
