@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundations of Modern AI - Pankaj Kumar</title>
+    <style>
+        @page { size: 16in 9in; margin: 0; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        .slide {
+            width: 100vw;
+            height: 100vh;
+            min-height: 100vh;
+            page-break-after: always;
+            page-break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            padding: 5vw 8vw;
+            background-color: #000000;
+            position: relative;
+            box-sizing: border-box;
+        }
+        .slide-title-page { justify-content: center; }
+        .accent-bar { width: 6vw; height: 0.4vw; background: #38bdf8; margin-bottom: 2vw; border-radius: 4px; }
+        h1.main-title { font-size: 4.5vw; font-weight: 700; color: #ffffff; line-height: 1.15; margin-bottom: 1.2vw; }
+        .subtitle { font-size: 1.8vw; color: #94a3b8; line-height: 1.4; }
+        .author-box { margin-top: 5vw; }
+        .author-name { font-size: 1.5vw; font-weight: 600; color: #ffffff; }
+        .author-role { font-size: 1.2vw; color: #64748b; margin-top: 0.4vw; }
+
+        h2.slide-heading { font-size: 3.8vw; font-weight: 700; color: #ffffff; margin-bottom: 0.8vw; }
+        .slide-desc { font-size: 1.6vw; color: #94a3b8; margin-bottom: 2.5vw; line-height: 1.5; }
+
+        .card-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2vw; margin-top: 1vw; }
+        .card-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.8vw; margin-top: 1vw; }
+        .card-grid-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5vw; margin-top: 1vw; }
+
+        .card {
+            background: #090a0f;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 1.8vw 2vw;
+        }
+        .card.accent-blue { border-color: #0284c7; }
+        .card.accent-purple { border-color: #7c3aed; }
+        .card.accent-red { border-color: #dc2626; }
+        .card-title { font-size: 1.6vw; font-weight: 600; color: #38bdf8; margin-bottom: 0.8vw; }
+        .card-title.purple { color: #c084fc; }
+        .card-title.red { color: #f87171; }
+        .card-text { font-size: 1.25vw; color: #cbd5e1; line-height: 1.6; }
+        
+        .list-unstyled { list-style: none; }
+        .list-unstyled li {
+            position: relative;
+            padding-left: 1.8vw;
+            font-size: 1.3vw;
+            color: #cbd5e1;
+            margin-bottom: 1vw;
+            line-height: 1.5;
+        }
+        .list-unstyled li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #38bdf8;
+            font-size: 1.6vw;
+        }
+
+        .nested-box-container {
+            border: 2px solid #0284c7;
+            background: #030712;
+            border-radius: 14px;
+            padding: 1.5vw;
+            margin-top: 1vw;
+        }
+        .nested-box-1 {
+            border: 2px solid #2563eb;
+            background: #0b0f19;
+            border-radius: 10px;
+            padding: 1.4vw;
+            margin-top: 1vw;
+        }
+        .nested-box-2 {
+            border: 2px solid #7c3aed;
+            background: #111424;
+            border-radius: 8px;
+            padding: 1.2vw;
+            margin-top: 1vw;
+        }
+        .nested-box-3 {
+            border: 2px solid #db2777;
+            background: #1a162b;
+            border-radius: 6px;
+            padding: 1vw;
+            margin-top: 1vw;
+        }
+        .box-label { font-size: 1.3vw; font-weight: 700; color: #38bdf8; }
+        .box-label.blue { color: #60a5fa; }
+        .box-label.purple { color: #c084fc; }
+        .box-label.pink { color: #f472b6; }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1 -->
+    <section class="slide slide-title-page">
+        <div class="accent-bar"></div>
+        <h1 class="main-title">Foundations of Modern AI</h1>
+        <div class="subtitle">From Core Principles & Vector Spaces to Transformers and LLMs</div>
+        <div class="author-box">
+            <div class="author-name">Pankaj Kumar</div>
+            <div class="author-role">AI & Automation Engineer | State Street &bull; github.com/Pankaj2512/AI-ML</div>
+        </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+        <h2 class="slide-heading">Deconstructing Intelligence</h2>
+        <div class="card accent-blue" style="margin-bottom: 2vw;">
+            <div class="card-title">Working Definition of Machine Intelligence:</div>
+            <div class="card-text" style="font-size: 1.5vw;">
+                The capacity of an autonomous computational system to perceive context, generalize from experience, and execute goal-directed actions across high-dimensional, uncertain domains.
+            </div>
+        </div>
+        <ul class="list-unstyled">
+            <li><strong>Contextual Perception:</strong> Extracting meaningful latent signals from unstructured raw sensory data.</li>
+            <li><strong>Generalization:</strong> Transferring learned representations to unseen test distributions without failing.</li>
+            <li><strong>Goal-Directed Adaptation:</strong> Optimizing decision pathways iteratively through internal loss signals.</li>
+        </ul>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Core Mechanism of Learning</h2>
+        <div class="slide-desc">Learning is not static information storage; it is continuous parameter adjustment via error feedback.</div>
+        <div class="card-grid-4">
+            <div class="card">
+                <div class="card-title">01 | Forward Pass</div>
+                <div class="card-text">Compute predictions based on current internal model parameters (weights W, biases b).</div>
+            </div>
+            <div class="card">
+                <div class="card-title">02 | Error Calculation</div>
+                <div class="card-text">Quantify divergence between prediction and ground-truth using an objective Loss Function L(theta).</div>
+            </div>
+            <div class="card">
+                <div class="card-title">03 | Credit Assignment</div>
+                <div class="card-text">Propagate gradient signals backwards through computational layers using chain-rule differentiation.</div>
+            </div>
+            <div class="card">
+                <div class="card-title">04 | Parameter Update</div>
+                <div class="card-text">Nudge parameters against the gradient surface via optimization algorithms (e.g. AdamW).</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+        <h2 class="slide-heading">Taxonomy of Knowledge: Explicit vs Implicit</h2>
+        <div class="card-grid-2">
+            <div class="card accent-blue">
+                <div class="card-title">Explicit Knowledge</div>
+                <div class="slide-desc" style="font-size: 1.1vw; margin-bottom: 1vw;">Declarative, symbolic, and easily codified</div>
+                <ul class="list-unstyled">
+                    <li>Easily documented in tables, if-else logic, & ontologies.</li>
+                    <li>Deterministic: Rules produce exact, repeatable outputs.</li>
+                    <li>Examples: Tax calculation rules, chess piece moves, parsing schemas.</li>
+                    <li>Failure Mode: Brittle when encountering noisy real-world edge cases.</li>
+                </ul>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">Implicit (Tacit) Knowledge</div>
+                <div class="slide-desc" style="font-size: 1.1vw; margin-bottom: 1vw;">Intuitive, latent, and non-codifiable</div>
+                <ul class="list-unstyled">
+                    <li>Knowledge that humans know intuitively but cannot write as rules.</li>
+                    <li>Distributed across millions of high-dimensional latent dimensions.</li>
+                    <li>Examples: Face recognition, humor, tone analysis, aesthetic judgment.</li>
+                    <li>Machine Learning Breakthrough: Captures implicit knowledge from data.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide">
+        <h2 class="slide-heading">Era 1: Why Rule-Based AI Hit a Wall</h2>
+        <div class="slide-desc">Early AI relied on Expert Systems - hand-crafted IF-THEN rules designed by domain specialists.</div>
+        <div style="display: flex; flex-direction: column; gap: 1vw;">
+            <div class="card accent-red">
+                <strong style="color: #f87171; font-size: 1.3vw;">Combinatorial Explosion:</strong>
+                <span class="card-text"> Real-world possibilities grow exponentially. Writing millions of rules is humanly impossible.</span>
+            </div>
+            <div class="card accent-red">
+                <strong style="color: #f87171; font-size: 1.3vw;">Brittle Edge Cases:</strong>
+                <span class="card-text"> A single unexpected input or slight typo crashes the entire deterministic rule pipeline.</span>
+            </div>
+            <div class="card accent-red">
+                <strong style="color: #f87171; font-size: 1.3vw;">Contextual Blindness:</strong>
+                <span class="card-text"> Language nuances (e.g. "Oh great!" said sarcastically) cannot be parsed by keyword matching.</span>
+            </div>
+            <div class="card accent-red">
+                <strong style="color: #f87171; font-size: 1.3vw;">Subjective Perception:</strong>
+                <span class="card-text"> Describing visual boundaries (what makes a cat a cat) cannot be formalized mathematically in rules.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Modern AI Hierarchy</h2>
+        <div class="nested-box-container">
+            <div class="box-label">ARTIFICIAL INTELLIGENCE (Broad Goal: Machines demonstrating intelligent behavior)</div>
+            <div class="nested-box-1">
+                <div class="box-label blue">MACHINE LEARNING (Algorithms that learn statistical patterns from data)</div>
+                <div class="nested-box-2">
+                    <div class="box-label purple">DEEP LEARNING (Multi-layer artificial neural networks extracting hierarchical features)</div>
+                    <div class="nested-box-3">
+                        <div class="box-label pink">GENERATIVE AI & LLMs (Transformers creating novel text, code, audio, and images)</div>
+                        <div style="color: #cbd5e1; font-size: 1.1vw; margin-top: 0.5vw;">Foundation Models (GPT-4o, Gemini 2.0, Claude 3.5, Llama 3) & Autonomous Agentic Workflows</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Historical Trajectory of AI</h2>
+        <div class="card-grid-3">
+            <div class="card accent-red">
+                <div class="card-title red">1970s - 1990s</div>
+                <h3 style="color: #ffffff; font-size: 1.4vw; margin-bottom: 0.8vw;">The AI Winters</h3>
+                <ul class="list-unstyled">
+                    <li>Overpromised capabilities.</li>
+                    <li>Severe compute shortages.</li>
+                    <li>Expert systems collapsed.</li>
+                    <li>Funding was frozen globally.</li>
+                </ul>
+            </div>
+            <div class="card accent-blue">
+                <div class="card-title">2012 Breakthrough</div>
+                <h3 style="color: #ffffff; font-size: 1.4vw; margin-bottom: 0.8vw;">The Deep Learning Era</h3>
+                <ul class="list-unstyled">
+                    <li>AlexNet wins ImageNet (2012).</li>
+                    <li>NVIDIA GPU acceleration.</li>
+                    <li>Web-scale labeled datasets.</li>
+                    <li>Convolutional & recurrent nets.</li>
+                </ul>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">2017 - Present</div>
+                <h3 style="color: #ffffff; font-size: 1.4vw; margin-bottom: 0.8vw;">The Transformer Revolution</h3>
+                <ul class="list-unstyled">
+                    <li>Attention Is All You Need.</li>
+                    <li>Foundation & frontier LLMs.</li>
+                    <li>Scaling laws validated.</li>
+                    <li>Autonomous Agentic systems.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="slide">
+        <h2 class="slide-heading">Why Language is Computationally Hard</h2>
+        <div class="slide-desc">Computers demand discrete deterministic values. Human language is continuous, messy & contextual.</div>
+        <div style="display: flex; flex-direction: column; gap: 1vw;">
+            <div class="card">
+                <strong style="color: #38bdf8; font-size: 1.3vw;">Syntactic Ambiguity:</strong>
+                <span class="card-text"> "I saw the astronomer with the telescope." (Who holds the telescope?)</span>
+            </div>
+            <div class="card">
+                <strong style="color: #38bdf8; font-size: 1.3vw;">Polysemy & Homonyms:</strong>
+                <span class="card-text"> "He withdrew cash at the bank" vs "They walked along the river bank."</span>
+            </div>
+            <div class="card">
+                <strong style="color: #38bdf8; font-size: 1.3vw;">Idiomatic & Pragmatic Depth:</strong>
+                <span class="card-text"> "Bite the bullet" or "Spill the beans" cannot be parsed literally word-by-word.</span>
+            </div>
+            <div class="card">
+                <strong style="color: #38bdf8; font-size: 1.3vw;">Coreference & Pronoun Binding:</strong>
+                <span class="card-text"> "The trophy did not fit in the suitcase because it was too large." (What is "it"?)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="slide">
+        <h2 class="slide-heading">Representing Words as Dense Vectors</h2>
+        <div class="slide-desc">The fundamental bridge: Mapping discrete vocabulary tokens to points in continuous vector space.</div>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">Word Vector Representation (Embedding Dimensions)</div>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw; margin-bottom: 0.4vw;">Token: "King"   -->  [ +0.89 (Royalty),  +0.92 (Masculinity),  -0.12 (Edibility), ... ]</p>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw; margin-bottom: 0.4vw;">Token: "Queen"  -->  [ +0.88 (Royalty),  -0.90 (Masculinity),  -0.10 (Edibility), ... ]</p>
+            <p class="card-text" style="font-family: monospace; font-size: 1.2vw;">Token: "Apple"  -->  [ -0.95 (Royalty),   0.00 (Masculinity),  +0.96 (Edibility), ... ]</p>
+        </div>
+        <div class="card accent-purple">
+            <div class="card-title purple">Semantic Vector Arithmetic</div>
+            <p class="card-text" style="font-size: 1.4vw; font-weight: 600; color: #ffffff;">Vector("King") - Vector("Man") + Vector("Woman") &approx; Vector("Queen")</p>
+            <p class="card-text" style="color: #94a3b8; margin-top: 0.5vw;">Geometric distance (cosine similarity) measures semantic affinity between concepts.</p>
+        </div>
+    </section>
+
+    <!-- Slide 10 -->
+    <section class="slide">
+        <h2 class="slide-heading">Sequential Processing & The RNN Bottleneck</h2>
+        <div class="slide-desc">Prior to Transformers, Recurrent Neural Networks (RNNs/LSTMs) processed text word-by-word sequentially.</div>
+        <div class="card accent-red" style="margin-bottom: 1.5vw;">
+            <div class="card-title red">Problem 1: Vanishing Gradients & Catastrophic Forgetting</div>
+            <p class="card-text" style="font-style: italic; margin-bottom: 0.5vw;">"The author, whose books on distributed computing were translated into 40 languages, [was/were] honored."</p>
+            <p class="card-text" style="color: #94a3b8;">By compressing all prior history into a single fixed hidden state vector h_t, information degrades over distance.</p>
+        </div>
+        <div class="card accent-red">
+            <div class="card-title red">Problem 2: No GPU Parallelization during Training</div>
+            <p class="card-text" style="margin-bottom: 0.5vw;">Step t cannot compute until step t-1 completes. This created a hard wall preventing scale on massive clusters.</p>
+            <p class="card-text" style="color: #94a3b8;">Result: Training on trillions of tokens was computationally intractable.</p>
+        </div>
+    </section>
+
+    <!-- Slide 11 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Transformer Paradigm: Self-Attention</h2>
+        <div class="slide-desc">Vaswani et al. (2017) discarded recurrence entirely in favor of global pairwise Attention.</div>
+        <div class="card-grid-3">
+            <div class="card accent-blue">
+                <div class="card-title">Global Receptive Field</div>
+                <div class="card-text">Every token attends to every other token simultaneously in O(1) path length, eliminating long-range memory loss.</div>
+            </div>
+            <div class="card accent-blue">
+                <div class="card-title">Massive Parallelism</div>
+                <div class="card-text">Whole sequence matrices compute concurrently via matrix multiplications (GEMM) optimized for GPU tensor cores.</div>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">Dynamic Context</div>
+                <div class="card-text">Token embeddings update dynamically based on the exact contextual meaning of surrounding words.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 12 -->
+    <section class="slide">
+        <h2 class="slide-heading">How Attention Resolves Context</h2>
+        <div class="card accent-blue" style="margin-bottom: 1.5vw;">
+            <div class="card-title">Sentence A:</div>
+            <p class="card-text" style="font-size: 1.4vw; color: #ffffff; margin-bottom: 0.5vw;">"The animal did not cross the street because <strong>it</strong> was too <strong>tired</strong>."</p>
+            <p class="card-text" style="color: #94a3b8;">&rarr; Attention weights dynamically link "it" with "animal" based on the adjective "tired".</p>
+        </div>
+        <div class="card accent-purple">
+            <div class="card-title purple">Sentence B (Single word change):</div>
+            <p class="card-text" style="font-size: 1.4vw; color: #ffffff; margin-bottom: 0.5vw;">"The animal did not cross the street because <strong>it</strong> was too <strong>wide</strong>."</p>
+            <p class="card-text" style="color: #94a3b8;">&rarr; Attention weights instantly re-route "it" to "street" based on the spatial property "wide".</p>
+        </div>
+    </section>
+
+    <!-- Slide 13 -->
+    <section class="slide">
+        <h2 class="slide-heading">Autoregressive Large Language Models</h2>
+        <div class="slide-desc">How simple next-token prediction gives rise to general-purpose intelligence.</div>
+        <div class="card-grid-3">
+            <div class="card">
+                <div class="card-title">1. Scaled Architecture</div>
+                <div class="card-text">Decoder-only Transformer stacks with billions to trillions of parameters.</div>
+            </div>
+            <div class="card">
+                <div class="card-title">2. Massive Pretraining</div>
+                <div class="card-text">Trained over trillions of tokens of code, books, and high-quality web data.</div>
+            </div>
+            <div class="card">
+                <div class="card-title purple">3. Objective Function</div>
+                <div class="card-text">Max-likelihood next token prediction: P(w_t | w_&lt;t). Forces deep world modeling.</div>
+            </div>
+        </div>
+        <div class="card" style="margin-top: 1.5vw; border-color: #38bdf8;">
+            <strong style="color: #38bdf8; font-size: 1.3vw;">Key Insight:</strong>
+            <span class="card-text"> To accurately predict the next word across human literature, the model must learn syntax, factual encyclopedic knowledge, mathematics, causal relations, and deductive logic.</span>
+        </div>
+    </section>
+
+    <!-- Slide 14 -->
+    <section class="slide">
+        <h2 class="slide-heading">The Modern Frontier: 2024 - 2026</h2>
+        <div class="card-grid-3">
+            <div class="card accent-blue">
+                <div class="card-title">Native Multimodality</div>
+                <ul class="list-unstyled">
+                    <li>Unified token spaces for text, vision, audio & code.</li>
+                    <li>Real-time speech-to-speech and video understanding.</li>
+                    <li>Cross-modal reasoning.</li>
+                </ul>
+            </div>
+            <div class="card accent-blue">
+                <div class="card-title">Test-Time Reasoning</div>
+                <ul class="list-unstyled">
+                    <li>Deliberative Chain-of-Thought prior to final generation.</li>
+                    <li>Verifier-guided search (MCTS, RL verification).</li>
+                    <li>Massive gains on STEM & code.</li>
+                </ul>
+            </div>
+            <div class="card accent-purple">
+                <div class="card-title purple">Autonomous Agents</div>
+                <ul class="list-unstyled">
+                    <li>Moving from chatbots to goal-directed action execution.</li>
+                    <li>Tool use, API orchestration, and persistent memory.</li>
+                    <li>Multi-agent collaborative graphs.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 15 -->
+    <section class="slide slide-title-page">
+        <h1 class="main-title" style="font-size: 4.5vw;">Questions & Discussion</h1>
+        <div class="subtitle" style="color: #38bdf8; margin-top: 1vw;">Next Module: 02_Neural_Network - Mathematical Foundations & PyTorch Implementation</div>
+        <div class="author-box" style="margin-top: 4vw;">
+            <div class="author-role" style="font-size: 1.3vw; color: #94a3b8;">github.com/Pankaj2512/AI-ML | Curated by Pankaj Kumar</div>
+        </div>
+    </section>
+
+</body>
+</html>
