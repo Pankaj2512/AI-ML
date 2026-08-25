@@ -16,10 +16,11 @@ Welcome to the **AI-ML** repository curated by **Pankaj Kumar**. This repository
 
 ## 📑 Orientation Slide Deck
 
-The initial session orientation deck is available in both PDF and interactive HTML formats:
+The initial session orientation deck is available in the [`orientation/`](./orientation/) folder:
 
-- 📄 **[AI_Orientation.pdf](./AI_Orientation.pdf)**: High-resolution 16:9 widescreen presentation deck.
-- 🌐 **[AI_Orientation.html](./AI_Orientation.html)**: Clean, browser-renderable slide version.
+- 📄 **[AI_Orientation.pdf](./orientation/AI_Orientation.pdf)**: High-resolution 16:9 widescreen presentation deck.
+- 🌐 **[AI_Orientation.html](./orientation/AI_Orientation.html)**: Interactive browser slide deck.
+- ⚙️ **[build_presentation.py](./orientation/build_presentation.py)**: Generator script to compile and update slides.
 
 ### Summary of Covered Topics:
 1. **AI Orientation & Landscape**: Adapting to fast-moving shifts in AI & modern engineering practices.

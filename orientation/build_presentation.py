@@ -1,3 +1,4 @@
+import os
 import sys
 
 class PDFBuilder:
@@ -88,7 +89,6 @@ def escape_pdf_text(text):
     return text.replace('\\', '\\\\').replace('(', '\\(').replace(')', '\\)')
 
 def draw_bullet(cx, cy, r=6.5, color="1 1 1"):
-    # Draw a smooth vector circle
     k = 0.55228475 * r
     return f"""{color} rg
 {cx+r:.2f} {cy:.2f} m
@@ -147,14 +147,12 @@ def main():
     # ------------------ SLIDE 3: About Me ------------------
     slide3 = [
         bg,
-        # Heading
         "1 1 1 rg",
         "BT",
         "/F2 82 Tf",
         "160 840 Td",
         f"({escape_pdf_text('About Me')}) Tj",
         "ET",
-        # Subheading Row: Pankaj Kumar & GitHub
         "1 1 1 rg",
         "BT",
         "/F2 46 Tf",
@@ -187,15 +185,12 @@ def main():
         ])
         y -= 95
         
-    # Interactive / clean state card snippet
     slide3.extend([
-        # Card outline
         "0.15 0.15 0.18 rg",
         "160 140 1600 140 re f",
         "0.25 0.28 0.35 RG",
         "2 w",
         "160 140 1600 140 re S",
-        # Text in card
         "1 1 1 rg",
         "BT",
         "/F2 30 Tf",
@@ -287,7 +282,9 @@ def main():
     ]
     builder.add_page(slide6)
     
-    builder.build("/Users/pankajkumar/.gemini/antigravity/scratch/AI-ML/repo/AI_Orientation.pdf")
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    output_path = os.path.join(script_dir, "AI_Orientation.pdf")
+    builder.build(output_path)
 
 if __name__ == "__main__":
     main()
