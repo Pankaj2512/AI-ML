@@ -9,6 +9,7 @@ This module establishes the foundational principles of Artificial Intelligence, 
 - 📄 **[Basic_Info_About_AI.pdf](./Basic_Info_About_AI.pdf)**: 16:9 widescreen presentation deck.
 - 🌐 **[Basic_Info_About_AI.html](./Basic_Info_About_AI.html)**: Interactive browser slide deck.
 - 🧊 **[LLM 3D Visualization](./LLM_Visualization/)**: Interactive 3D visualizer of Transformer layers & tensor mechanics ([Direct Link](https://bbycroft.net/llm)).
+- 🔓 **[Jailbreaking AI & Red Teaming](./Jailbreaking_AI/)**: Analysis of adversarial prompt attacks, alignment bypasses, and enterprise defense guardrails ([Plinius L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S)).
 - ⚙️ **[build_presentation.py](./build_presentation.py)**: Python generator script.
 
 ---
