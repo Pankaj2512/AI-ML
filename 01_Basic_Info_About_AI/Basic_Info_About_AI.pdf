@@ -88,7 +88,7 @@ endobj
 endobj
 9 0 obj
 <<
-  /Length 1732
+  /Length 1375
 >>
 stream
 0 0 0 rg
@@ -97,88 +97,82 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Deconstructing Intelligence) Tj
 ET
 0.06 0.07 0.09 rg
-160 460 1600 240 re f
+160 580 1600 220 re f
 0.22 0.3 0.45 RG
 2 w
-160 460 1600 240 re S
-0.25 0.65 1 rg
+160 580 1600 220 re S
+0.3 0.75 1 rg
 BT
-/F2 34 Tf
-210 610 Td
+/F2 32 Tf
+200 735 Td
 (Working Definition of Machine Intelligence:) Tj
 ET
 0.92 0.94 0.98 rg
 BT
-/F1 32 Tf
-210 540 Td
+/F1 26 Tf
+200 680 Td
 (The capacity of an autonomous computational system to perceive context, generalize from) Tj
 ET
 0.92 0.94 0.98 rg
 BT
-/F1 32 Tf
-210 495 Td
+/F1 26 Tf
+200 635 Td
 (experience, and execute goal-directed actions across high-dimensional, uncertain domains.) Tj
 ET
-0.3 0.7 1 rg
-185.50 360.00 m
-185.50 363.04 183.04 365.50 180.00 365.50 c
-176.96 365.50 174.50 363.04 174.50 360.00 c
-174.50 356.96 176.96 354.50 180.00 354.50 c
-183.04 354.50 185.50 356.96 185.50 360.00 c
-f
-1 1 1 rg
+0.07 0.08 0.1 rg
+160 470 1600 85 re f
+0.18 0.22 0.3 RG
+1.5 w
+160 470 1600 85 re S
+0.35 0.75 1 rg
 BT
-/F2 28 Tf
-210 350 Td
-(Contextual Perception:) Tj
+/F2 26 Tf
+200 515 Td
+(Contextual Perception) Tj
 ET
-0.75 0.8 0.85 rg
+0.85 0.88 0.92 rg
 BT
-/F1 28 Tf
-520 350 Td
+/F1 24 Tf
+590 515 Td
 (Extracting meaningful latent signals from unstructured raw sensory data.) Tj
 ET
-0.3 0.7 1 rg
-185.50 290.00 m
-185.50 293.04 183.04 295.50 180.00 295.50 c
-176.96 295.50 174.50 293.04 174.50 290.00 c
-174.50 286.96 176.96 284.50 180.00 284.50 c
-183.04 284.50 185.50 286.96 185.50 290.00 c
-f
-1 1 1 rg
+0.07 0.08 0.1 rg
+160 365 1600 85 re f
+0.18 0.22 0.3 RG
+1.5 w
+160 365 1600 85 re S
+0.35 0.75 1 rg
 BT
-/F2 28 Tf
-210 280 Td
-(Generalization:) Tj
+/F2 26 Tf
+200 410 Td
+(Generalization) Tj
 ET
-0.75 0.8 0.85 rg
+0.85 0.88 0.92 rg
 BT
-/F1 28 Tf
-520 280 Td
+/F1 24 Tf
+590 410 Td
 (Transferring learned representations to unseen test distributions without failing.) Tj
 ET
-0.3 0.7 1 rg
-185.50 220.00 m
-185.50 223.04 183.04 225.50 180.00 225.50 c
-176.96 225.50 174.50 223.04 174.50 220.00 c
-174.50 216.96 176.96 214.50 180.00 214.50 c
-183.04 214.50 185.50 216.96 185.50 220.00 c
-f
-1 1 1 rg
+0.07 0.08 0.1 rg
+160 260 1600 85 re f
+0.18 0.22 0.3 RG
+1.5 w
+160 260 1600 85 re S
+0.35 0.75 1 rg
 BT
-/F2 28 Tf
-210 210 Td
-(Goal-Directed Adaptation:) Tj
+/F2 26 Tf
+200 305 Td
+(Goal-Directed Adaptation) Tj
 ET
-0.75 0.8 0.85 rg
+0.85 0.88 0.92 rg
 BT
-/F1 28 Tf
-520 210 Td
-(Optimizing decision pathways iteratively through internal loss signals.) Tj
+/F1 24 Tf
+590 305 Td
+(Optimizing decision pathways iteratively through internal loss feedback.) Tj
 ET
 endstream
 endobj
@@ -199,7 +193,7 @@ endobj
 endobj
 11 0 obj
 <<
-  /Length 1427
+  /Length 1554
 >>
 stream
 0 0 0 rg
@@ -208,82 +202,106 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (The Core Mechanism of Learning) Tj
 ET
 0.6 0.65 0.75 rg
 BT
-/F1 32 Tf
-160 760 Td
-(Learning is not static information storage; it is continuous parameter adjustment via error feedback.) Tj
+/F1 30 Tf
+160 790 Td
+(Learning is continuous parameter adjustment guided by objective loss feedback.) Tj
 ET
-0.07 0.08 0.1 rg
-160 520 780 160 re f
-0.18 0.22 0.3 RG
+0.07 0.08 0.11 rg
+160 480 780 240 re f
+0.22 0.32 0.48 RG
 1.5 w
-160 520 780 160 re S
-0.3 0.7 1 rg
+160 480 780 240 re S
+0.35 0.75 1 rg
 BT
-/F2 28 Tf
-190 625 Td
+/F2 30 Tf
+200 655 Td
 (01  |  Forward Pass) Tj
 ET
-0.8 0.85 0.9 rg
+0.85 0.88 0.94 rg
 BT
-/F1 22 Tf
-190 575 Td
-(Compute predictions based on current internal model parameters \(weights W, biases b\).) Tj
+/F1 24 Tf
+200 595 Td
+(Compute predictions based on current model) Tj
 ET
-0.07 0.08 0.1 rg
-980 520 780 160 re f
-0.18 0.22 0.3 RG
-1.5 w
-980 520 780 160 re S
-0.3 0.7 1 rg
+0.85 0.88 0.94 rg
 BT
-/F2 28 Tf
-1010 625 Td
+/F1 24 Tf
+200 557 Td
+(weights \(W\) and biases \(b\).) Tj
+ET
+0.07 0.08 0.11 rg
+980 480 780 240 re f
+0.22 0.32 0.48 RG
+1.5 w
+980 480 780 240 re S
+0.35 0.75 1 rg
+BT
+/F2 30 Tf
+1020 655 Td
 (02  |  Error Calculation) Tj
 ET
-0.8 0.85 0.9 rg
+0.85 0.88 0.94 rg
 BT
-/F1 22 Tf
-1010 575 Td
-(Quantify divergence between prediction and ground-truth using an objective Loss Function L\(theta\).) Tj
+/F1 24 Tf
+1020 595 Td
+(Quantify divergence between prediction and) Tj
 ET
-0.07 0.08 0.1 rg
-160 330 780 160 re f
-0.18 0.22 0.3 RG
-1.5 w
-160 330 780 160 re S
-0.3 0.7 1 rg
+0.85 0.88 0.94 rg
 BT
-/F2 28 Tf
-190 435 Td
+/F1 24 Tf
+1020 557 Td
+(ground-truth using Loss L\(theta\).) Tj
+ET
+0.07 0.08 0.11 rg
+160 200 780 240 re f
+0.22 0.32 0.48 RG
+1.5 w
+160 200 780 240 re S
+0.35 0.75 1 rg
+BT
+/F2 30 Tf
+200 375 Td
 (03  |  Credit Assignment) Tj
 ET
-0.8 0.85 0.9 rg
+0.85 0.88 0.94 rg
 BT
-/F1 22 Tf
-190 385 Td
-(Propagate gradient signals backwards through computational layers using chain-rule differentiation.) Tj
+/F1 24 Tf
+200 315 Td
+(Propagate gradient signals backwards through) Tj
 ET
-0.07 0.08 0.1 rg
-980 330 780 160 re f
-0.18 0.22 0.3 RG
-1.5 w
-980 330 780 160 re S
-0.3 0.7 1 rg
+0.85 0.88 0.94 rg
 BT
-/F2 28 Tf
-1010 435 Td
+/F1 24 Tf
+200 277 Td
+(layers via chain-rule calculus.) Tj
+ET
+0.07 0.08 0.11 rg
+980 200 780 240 re f
+0.22 0.32 0.48 RG
+1.5 w
+980 200 780 240 re S
+0.35 0.75 1 rg
+BT
+/F2 30 Tf
+1020 375 Td
 (04  |  Parameter Update) Tj
 ET
-0.8 0.85 0.9 rg
+0.85 0.88 0.94 rg
 BT
-/F1 22 Tf
-1010 385 Td
-(Nudge parameters against the gradient surface via optimization algorithms \(e.g. AdamW\).) Tj
+/F1 24 Tf
+1020 315 Td
+(Nudge parameters against the loss gradient) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 24 Tf
+1020 277 Td
+(using optimizers like AdamW.) Tj
 ET
 endstream
 endobj
@@ -304,7 +322,7 @@ endobj
 endobj
 13 0 obj
 <<
-  /Length 3250
+  /Length 3702
 >>
 stream
 0 0 0 rg
@@ -313,146 +331,200 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Taxonomy of Knowledge: Explicit vs Implicit) Tj
 ET
-0.06 0.07 0.09 rg
-160 200 780 560 re f
-0.2 0.25 0.35 RG
-1.5 w
-160 200 780 560 re S
-0.3 0.75 1 rg
+0.6 0.65 0.75 rg
 BT
-/F2 36 Tf
-210 680 Td
+/F1 30 Tf
+160 790 Td
+(Understanding how different types of knowledge require fundamentally different architectures.) Tj
+ET
+0.06 0.07 0.09 rg
+160 160 780 580 re f
+0.22 0.35 0.5 RG
+1.5 w
+160 160 780 580 re S
+0.35 0.75 1 rg
+BT
+/F2 34 Tf
+205 680 Td
 (Explicit Knowledge) Tj
 ET
 0.6 0.65 0.75 rg
 BT
-/F3 24 Tf
-210 635 Td
+/F3 22 Tf
+205 640 Td
 (Declarative, symbolic, and easily codified) Tj
 ET
-0.3 0.75 1 rg
-215.00 548.00 m
-215.00 550.76 212.76 553.00 210.00 553.00 c
-207.24 553.00 205.00 550.76 205.00 548.00 c
-205.00 545.24 207.24 543.00 210.00 543.00 c
-212.76 543.00 215.00 545.24 215.00 548.00 c
+0.35 0.75 1 rg
+210.00 568.00 m
+210.00 570.76 207.76 573.00 205.00 573.00 c
+202.24 573.00 200.00 570.76 200.00 568.00 c
+200.00 565.24 202.24 563.00 205.00 563.00 c
+207.76 563.00 210.00 565.24 210.00 568.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-235 540 Td
-(Easily documented in tables, if-else logic, & ontologies.) Tj
+/F1 22 Tf
+230 560 Td
+(Easily documented in tables, schemas &) Tj
 ET
-0.3 0.75 1 rg
-215.00 473.00 m
-215.00 475.76 212.76 478.00 210.00 478.00 c
-207.24 478.00 205.00 475.76 205.00 473.00 c
-205.00 470.24 207.24 468.00 210.00 468.00 c
-212.76 468.00 215.00 470.24 215.00 473.00 c
-f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-235 465 Td
-(Deterministic: Rules produce exact, repeatable outputs.) Tj
+/F1 22 Tf
+230 528 Td
+(if-else rules.) Tj
 ET
-0.3 0.75 1 rg
-215.00 398.00 m
-215.00 400.76 212.76 403.00 210.00 403.00 c
-207.24 403.00 205.00 400.76 205.00 398.00 c
-205.00 395.24 207.24 393.00 210.00 393.00 c
-212.76 393.00 215.00 395.24 215.00 398.00 c
+0.35 0.75 1 rg
+210.00 483.00 m
+210.00 485.76 207.76 488.00 205.00 488.00 c
+202.24 488.00 200.00 485.76 200.00 483.00 c
+200.00 480.24 202.24 478.00 205.00 478.00 c
+207.76 478.00 210.00 480.24 210.00 483.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-235 390 Td
-(Examples: Tax calculation rules, chess piece moves, parsing schemas.) Tj
+/F1 22 Tf
+230 475 Td
+(Deterministic: Fixed rules produce exact) Tj
 ET
-0.3 0.75 1 rg
-215.00 323.00 m
-215.00 325.76 212.76 328.00 210.00 328.00 c
-207.24 328.00 205.00 325.76 205.00 323.00 c
-205.00 320.24 207.24 318.00 210.00 318.00 c
-212.76 318.00 215.00 320.24 215.00 323.00 c
-f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-235 315 Td
-(Failure Mode: Brittle when encountering noisy real-world edge cases.) Tj
+/F1 22 Tf
+230 443 Td
+(outputs.) Tj
+ET
+0.35 0.75 1 rg
+210.00 398.00 m
+210.00 400.76 207.76 403.00 205.00 403.00 c
+202.24 403.00 200.00 400.76 200.00 398.00 c
+200.00 395.24 202.24 393.00 205.00 393.00 c
+207.76 393.00 210.00 395.24 210.00 398.00 c
+f
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+230 390 Td
+(Examples: Tax calculation rules, chess) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+230 358 Td
+(piece rules.) Tj
+ET
+0.35 0.75 1 rg
+210.00 313.00 m
+210.00 315.76 207.76 318.00 205.00 318.00 c
+202.24 318.00 200.00 315.76 200.00 313.00 c
+200.00 310.24 202.24 308.00 205.00 308.00 c
+207.76 308.00 210.00 310.24 210.00 313.00 c
+f
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+230 305 Td
+(Limitation: Extremely brittle against) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+230 273 Td
+(noisy edge cases.) Tj
 ET
 0.06 0.07 0.09 rg
-980 200 780 560 re f
-0.35 0.25 0.45 RG
+980 160 780 580 re f
+0.45 0.25 0.6 RG
 1.5 w
-980 200 780 560 re S
+980 160 780 580 re S
 0.85 0.45 1 rg
 BT
-/F2 36 Tf
-1030 680 Td
+/F2 34 Tf
+1025 680 Td
 (Implicit \(Tacit\) Knowledge) Tj
 ET
 0.6 0.65 0.75 rg
 BT
-/F3 24 Tf
-1030 635 Td
+/F3 22 Tf
+1025 640 Td
 (Intuitive, latent, and non-codifiable) Tj
 ET
 0.85 0.45 1 rg
-1035.00 548.00 m
-1035.00 550.76 1032.76 553.00 1030.00 553.00 c
-1027.24 553.00 1025.00 550.76 1025.00 548.00 c
-1025.00 545.24 1027.24 543.00 1030.00 543.00 c
-1032.76 543.00 1035.00 545.24 1035.00 548.00 c
+1030.00 568.00 m
+1030.00 570.76 1027.76 573.00 1025.00 573.00 c
+1022.24 573.00 1020.00 570.76 1020.00 568.00 c
+1020.00 565.24 1022.24 563.00 1025.00 563.00 c
+1027.76 563.00 1030.00 565.24 1030.00 568.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-1055 540 Td
-(Knowledge that humans know intuitively but cannot write as rules.) Tj
+/F1 22 Tf
+1050 560 Td
+(Knowledge humans have intuitively without) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+1050 528 Td
+(strict rules.) Tj
 ET
 0.85 0.45 1 rg
-1035.00 473.00 m
-1035.00 475.76 1032.76 478.00 1030.00 478.00 c
-1027.24 478.00 1025.00 475.76 1025.00 473.00 c
-1025.00 470.24 1027.24 468.00 1030.00 468.00 c
-1032.76 468.00 1035.00 470.24 1035.00 473.00 c
+1030.00 483.00 m
+1030.00 485.76 1027.76 488.00 1025.00 488.00 c
+1022.24 488.00 1020.00 485.76 1020.00 483.00 c
+1020.00 480.24 1022.24 478.00 1025.00 478.00 c
+1027.76 478.00 1030.00 480.24 1030.00 483.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-1055 465 Td
-(Distributed across millions of high-dimensional latent dimensions.) Tj
+/F1 22 Tf
+1050 475 Td
+(Distributed across millions of latent) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+1050 443 Td
+(dimensions.) Tj
 ET
 0.85 0.45 1 rg
-1035.00 398.00 m
-1035.00 400.76 1032.76 403.00 1030.00 403.00 c
-1027.24 403.00 1025.00 400.76 1025.00 398.00 c
-1025.00 395.24 1027.24 393.00 1030.00 393.00 c
-1032.76 393.00 1035.00 395.24 1035.00 398.00 c
+1030.00 398.00 m
+1030.00 400.76 1027.76 403.00 1025.00 403.00 c
+1022.24 403.00 1020.00 400.76 1020.00 398.00 c
+1020.00 395.24 1022.24 393.00 1025.00 393.00 c
+1027.76 393.00 1030.00 395.24 1030.00 398.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-1055 390 Td
-(Examples: Face recognition, humor, tone analysis, aesthetic judgment.) Tj
+/F1 22 Tf
+1050 390 Td
+(Examples: Facial recognition, humor, tone) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+1050 358 Td
+(analysis.) Tj
 ET
 0.85 0.45 1 rg
-1035.00 323.00 m
-1035.00 325.76 1032.76 328.00 1030.00 328.00 c
-1027.24 328.00 1025.00 325.76 1025.00 323.00 c
-1025.00 320.24 1027.24 318.00 1030.00 318.00 c
-1032.76 318.00 1035.00 320.24 1035.00 323.00 c
+1030.00 313.00 m
+1030.00 315.76 1027.76 318.00 1025.00 318.00 c
+1022.24 318.00 1020.00 315.76 1020.00 313.00 c
+1020.00 310.24 1022.24 308.00 1025.00 308.00 c
+1027.76 308.00 1030.00 310.24 1030.00 313.00 c
 f
-0.85 0.88 0.92 rg
+0.85 0.88 0.94 rg
 BT
-/F1 24 Tf
-1055 315 Td
-(Machine Learning Breakthrough: Captures implicit knowledge from data.) Tj
+/F1 22 Tf
+1050 305 Td
+(Breakthrough: Deep Learning captures) Tj
+ET
+0.85 0.88 0.94 rg
+BT
+/F1 22 Tf
+1050 273 Td
+(implicit patterns.) Tj
 ET
 endstream
 endobj
@@ -473,7 +545,7 @@ endobj
 endobj
 15 0 obj
 <<
-  /Length 1422
+  /Length 1413
 >>
 stream
 0 0 0 rg
@@ -482,82 +554,82 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Era 1: Why Rule-Based AI Hit a Wall) Tj
 ET
 0.6 0.65 0.75 rg
 BT
 /F1 30 Tf
-160 765 Td
-(Early AI relied on Expert Systems - hand-crafted IF-THEN rules designed by domain specialists.) Tj
+160 790 Td
+(Early AI relied on Expert Systems - hand-crafted IF-THEN heuristics designed by specialists.) Tj
 ET
 0.08 0.08 0.1 rg
-160 620 1600 95 re f
-0.2 0.22 0.28 RG
+160 630 1600 95 re f
+0.25 0.22 0.28 RG
 1.5 w
-160 620 1600 95 re S
-1 0.4 0.4 rg
+160 630 1600 95 re S
+1 0.45 0.45 rg
 BT
 /F2 26 Tf
-200 675 Td
+200 685 Td
 (Combinatorial Explosion) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-560 675 Td
-(Real-world possibilities grow exponentially. Writing millions of rules is humanly impossible.) Tj
+/F1 23 Tf
+580 685 Td
+(Real-world combinations scale exponentially. Manually writing millions of rules is impossible.) Tj
 ET
 0.08 0.08 0.1 rg
-160 495 1600 95 re f
-0.2 0.22 0.28 RG
+160 505 1600 95 re f
+0.25 0.22 0.28 RG
 1.5 w
-160 495 1600 95 re S
-1 0.4 0.4 rg
+160 505 1600 95 re S
+1 0.45 0.45 rg
 BT
 /F2 26 Tf
-200 550 Td
+200 560 Td
 (Brittle Edge Cases) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-560 550 Td
-(A single unexpected input or slight typo crashes the entire deterministic rule pipeline.) Tj
+/F1 23 Tf
+580 560 Td
+(A single unexpected input or typo crashes the deterministic pipeline without fallback.) Tj
 ET
 0.08 0.08 0.1 rg
-160 370 1600 95 re f
-0.2 0.22 0.28 RG
+160 380 1600 95 re f
+0.25 0.22 0.28 RG
 1.5 w
-160 370 1600 95 re S
-1 0.4 0.4 rg
+160 380 1600 95 re S
+1 0.45 0.45 rg
 BT
 /F2 26 Tf
-200 425 Td
+200 435 Td
 (Contextual Blindness) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-560 425 Td
-(Language nuances \(e.g. 'Oh great!' said sarcastically\) cannot be parsed by keyword matching.) Tj
+/F1 23 Tf
+580 435 Td
+(Language nuances \(e.g. sarcasm: 'Oh great!'\) cannot be parsed by keyword dictionaries.) Tj
 ET
 0.08 0.08 0.1 rg
-160 245 1600 95 re f
-0.2 0.22 0.28 RG
+160 255 1600 95 re f
+0.25 0.22 0.28 RG
 1.5 w
-160 245 1600 95 re S
-1 0.4 0.4 rg
+160 255 1600 95 re S
+1 0.45 0.45 rg
 BT
 /F2 26 Tf
-200 300 Td
+200 310 Td
 (Subjective Perception) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-560 300 Td
-(Describing visual boundaries \(what makes a cat a cat\) cannot be formalized mathematically in rules.) Tj
+/F1 23 Tf
+580 310 Td
+(Visual boundaries \(what makes a cat a cat\) cannot be formalized in deterministic rules.) Tj
 ET
 endstream
 endobj
@@ -578,7 +650,7 @@ endobj
 endobj
 17 0 obj
 <<
-  /Length 1075
+  /Length 1217
 >>
 stream
 0 0 0 rg
@@ -587,54 +659,60 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (The Modern AI Hierarchy) Tj
 ET
+0.6 0.65 0.75 rg
+BT
+/F1 30 Tf
+160 790 Td
+(How modern Generative AI relates to classical Machine Learning and Deep Learning.) Tj
+ET
 0.05 0.06 0.08 rg
-160 160 1600 580 re f
+160 140 1600 600 re f
 0.2 0.3 0.45 RG
 2 w
-160 160 1600 580 re S
+160 140 1600 600 re S
 0.3 0.75 1 rg
 BT
-/F2 28 Tf
-190 695 Td
+/F2 26 Tf
+190 685 Td
 (ARTIFICIAL INTELLIGENCE \(Broad Goal: Machines demonstrating intelligent behavior\)) Tj
 ET
 0.07 0.08 0.11 rg
-200 190 1520 460 re f
+200 170 1520 480 re f
 0.3 0.4 0.6 RG
 2 w
-200 190 1520 460 re S
+200 170 1520 480 re S
 0.4 0.8 1 rg
 BT
-/F2 26 Tf
-230 605 Td
-(MACHINE LEARNING \(Algorithms that learn statistical patterns from data\)) Tj
+/F2 25 Tf
+230 600 Td
+(MACHINE LEARNING \(Algorithms that learn statistical patterns directly from data\)) Tj
 ET
 0.09 0.1 0.14 rg
-240 220 1440 340 re f
+240 200 1440 360 re f
 0.45 0.3 0.65 RG
 2 w
-240 220 1440 340 re S
+240 200 1440 360 re S
 0.75 0.5 1 rg
 BT
 /F2 24 Tf
-270 515 Td
+270 510 Td
 (DEEP LEARNING \(Multi-layer artificial neural networks extracting hierarchical features\)) Tj
 ET
 0.12 0.13 0.18 rg
-280 250 1360 220 re f
+280 230 1360 240 re f
 0.85 0.45 0.95 RG
 2 w
-280 250 1360 220 re S
+280 230 1360 240 re S
 1 0.5 0.8 rg
 BT
 /F2 24 Tf
 310 420 Td
 (GENERATIVE AI & LLMs \(Transformers creating novel text, code, audio, and images\)) Tj
 ET
-0.8 0.85 0.9 rg
+0.85 0.88 0.92 rg
 BT
 /F1 22 Tf
 310 350 Td
@@ -659,7 +737,7 @@ endobj
 endobj
 19 0 obj
 <<
-  /Length 1657
+  /Length 1786
 >>
 stream
 0 0 0 rg
@@ -668,130 +746,136 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (The Historical Trajectory of AI) Tj
 ET
+0.6 0.65 0.75 rg
+BT
+/F1 30 Tf
+160 790 Td
+(Three distinct eras that shaped the current state of artificial intelligence.) Tj
+ET
 0.07 0.08 0.1 rg
-160 240 500 500 re f
-0.2 0.25 0.35 RG
+160 180 500 560 re f
+0.3 0.22 0.28 RG
 1.5 w
-160 240 500 500 re S
-1 0.4 0.4 rg
+160 180 500 560 re S
+1 0.45 0.45 rg
 BT
 /F2 30 Tf
-190 680 Td
+195 680 Td
 (1970s - 1990s) Tj
 ET
 1 1 1 rg
 BT
 /F2 26 Tf
-190 635 Td
+195 635 Td
 (The AI Winters) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 560 Td
+195 560 Td
 (- Overpromised capabilities.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 500 Td
-(- Severe compute shortages.) Tj
+195 510 Td
+(- Severe compute bottlenecks.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 440 Td
-(- Expert systems collapsed.) Tj
+195 460 Td
+(- Expert systems failed scale.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 380 Td
-(- Funding was frozen globally.) Tj
+195 410 Td
+(- Global research funding froze.) Tj
 ET
 0.07 0.08 0.1 rg
-710 240 500 500 re f
+710 180 500 560 re f
 0.25 0.35 0.5 RG
 1.5 w
-710 240 500 500 re S
+710 180 500 560 re S
 0.4 0.8 1 rg
 BT
 /F2 30 Tf
-740 680 Td
+745 680 Td
 (2012 Breakthrough) Tj
 ET
 1 1 1 rg
 BT
 /F2 26 Tf
-740 635 Td
+745 635 Td
 (The Deep Learning Era) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 560 Td
+745 560 Td
 (- AlexNet wins ImageNet \(2012\).) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 500 Td
-(- NVIDIA GPU acceleration.) Tj
+745 510 Td
+(- NVIDIA GPU parallelism.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 440 Td
+745 460 Td
 (- Web-scale labeled datasets.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 380 Td
-(- Convolutional & recurrent nets.) Tj
+745 410 Td
+(- End-to-end backprop models.) Tj
 ET
 0.07 0.08 0.1 rg
-1260 240 500 500 re f
+1260 180 500 560 re f
 0.45 0.3 0.65 RG
 1.5 w
-1260 240 500 500 re S
+1260 180 500 560 re S
 0.85 0.45 1 rg
 BT
 /F2 30 Tf
-1290 680 Td
+1295 680 Td
 (2017 - Present) Tj
 ET
 1 1 1 rg
 BT
 /F2 26 Tf
-1290 635 Td
-(The Transformer Revolution) Tj
+1295 635 Td
+(Transformer Revolution) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 560 Td
+1295 560 Td
 (- Attention Is All You Need.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 500 Td
-(- Foundation & frontier LLMs.) Tj
+1295 510 Td
+(- Frontier Foundation Models.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 440 Td
-(- Scaling laws validated.) Tj
+1295 460 Td
+(- Scaling laws & emergence.) Tj
 ET
-0.7 0.75 0.8 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 380 Td
+1295 410 Td
 (- Autonomous Agentic systems.) Tj
 ET
 endstream
@@ -813,7 +897,7 @@ endobj
 endobj
 21 0 obj
 <<
-  /Length 1377
+  /Length 1373
 >>
 stream
 0 0 0 rg
@@ -822,81 +906,81 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Why Language is Computationally Hard) Tj
 ET
 0.6 0.65 0.75 rg
 BT
-/F1 32 Tf
-160 760 Td
-(Computers demand discrete deterministic values. Human language is continuous, messy & contextual.) Tj
+/F1 30 Tf
+160 790 Td
+(Computers operate on deterministic discrete math; human language is ambiguous and contextual.) Tj
 ET
 0.08 0.08 0.1 rg
-160 615 1600 90 re f
+160 630 1600 95 re f
 0.22 0.26 0.35 RG
 1.5 w
-160 615 1600 90 re S
+160 630 1600 95 re S
 0.35 0.75 1 rg
 BT
 /F2 26 Tf
-200 665 Td
+200 685 Td
 (Syntactic Ambiguity) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-640 665 Td
+/F1 23 Tf
+620 685 Td
 ('I saw the astronomer with the telescope.' \(Who holds the telescope?\)) Tj
 ET
 0.08 0.08 0.1 rg
-160 495 1600 90 re f
+160 505 1600 95 re f
 0.22 0.26 0.35 RG
 1.5 w
-160 495 1600 90 re S
+160 505 1600 95 re S
 0.35 0.75 1 rg
 BT
 /F2 26 Tf
-200 545 Td
+200 560 Td
 (Polysemy & Homonyms) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-640 545 Td
+/F1 23 Tf
+620 560 Td
 ('He withdrew cash at the bank' vs 'They walked along the river bank.') Tj
 ET
 0.08 0.08 0.1 rg
-160 375 1600 90 re f
+160 380 1600 95 re f
 0.22 0.26 0.35 RG
 1.5 w
-160 375 1600 90 re S
+160 380 1600 95 re S
 0.35 0.75 1 rg
 BT
 /F2 26 Tf
-200 425 Td
+200 435 Td
 (Idiomatic & Pragmatic Depth) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-640 425 Td
+/F1 23 Tf
+620 435 Td
 ('Bite the bullet' or 'Spill the beans' cannot be parsed literally word-by-word.) Tj
 ET
 0.08 0.08 0.1 rg
-160 255 1600 90 re f
+160 255 1600 95 re f
 0.22 0.26 0.35 RG
 1.5 w
-160 255 1600 90 re S
+160 255 1600 95 re S
 0.35 0.75 1 rg
 BT
 /F2 26 Tf
-200 305 Td
+200 310 Td
 (Coreference & Pronoun Binding) Tj
 ET
 0.85 0.88 0.92 rg
 BT
-/F1 24 Tf
-640 305 Td
+/F1 23 Tf
+620 310 Td
 ('The trophy did not fit in the suitcase because it was too large.' \(What is 'it'?\)) Tj
 ET
 endstream
@@ -918,7 +1002,7 @@ endobj
 endobj
 23 0 obj
 <<
-  /Length 1283
+  /Length 1278
 >>
 stream
 0 0 0 rg
@@ -927,66 +1011,66 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Representing Words as Dense Vectors) Tj
 ET
 0.6 0.65 0.75 rg
 BT
 /F1 30 Tf
-160 765 Td
-(The fundamental bridge: Mapping discrete vocabulary tokens to points in continuous vector space.) Tj
+160 790 Td
+(Mapping discrete vocabulary tokens into high-dimensional continuous geometric space.) Tj
 ET
 0.06 0.07 0.09 rg
-160 450 1600 240 re f
+160 440 1600 280 re f
 0.25 0.35 0.5 RG
 1.5 w
-160 450 1600 240 re S
+160 440 1600 280 re S
 0.4 0.8 1 rg
 BT
 /F2 30 Tf
-200 625 Td
+205 665 Td
 (Word Vector Representation \(Embedding Dimensions\)) Tj
 ET
 0.9 0.92 0.96 rg
 BT
-/F1 26 Tf
-200 565 Td
+/F1 25 Tf
+205 605 Td
 (Token: 'King'   -->  [ +0.89 \(Royalty\),  +0.92 \(Masculinity\),  -0.12 \(Edibility\), ... ]) Tj
 ET
 0.9 0.92 0.96 rg
 BT
-/F1 26 Tf
-200 515 Td
+/F1 25 Tf
+205 555 Td
 (Token: 'Queen'  -->  [ +0.88 \(Royalty\),  -0.90 \(Masculinity\),  -0.10 \(Edibility\), ... ]) Tj
 ET
 0.9 0.92 0.96 rg
 BT
-/F1 26 Tf
-200 465 Td
+/F1 25 Tf
+205 505 Td
 (Token: 'Apple'  -->  [ -0.95 \(Royalty\),   0.00 \(Masculinity\),  +0.96 \(Edibility\), ... ]) Tj
 ET
 0.08 0.09 0.12 rg
-160 180 1600 220 re f
+160 160 1600 240 re f
 0.35 0.25 0.45 RG
 1.5 w
-160 180 1600 220 re S
+160 160 1600 240 re S
 0.85 0.45 1 rg
 BT
-/F2 28 Tf
-200 340 Td
+/F2 30 Tf
+205 335 Td
 (Semantic Vector Arithmetic) Tj
 ET
 0.85 0.88 0.92 rg
 BT
 /F1 26 Tf
-200 280 Td
+205 275 Td
 (Vector\('King'\) - Vector\('Man'\) + Vector\('Woman'\)  ~=  Vector\('Queen'\)) Tj
 ET
 0.7 0.75 0.8 rg
 BT
-/F1 22 Tf
-200 230 Td
-(Geometric distance \(cosine similarity\) measures semantic affinity between concepts.) Tj
+/F1 23 Tf
+205 220 Td
+(Geometric proximity \(cosine similarity\) directly reflects semantic affinity between words.) Tj
 ET
 endstream
 endobj
@@ -1007,7 +1091,7 @@ endobj
 endobj
 25 0 obj
 <<
-  /Length 1237
+  /Length 1217
 >>
 stream
 0 0 0 rg
@@ -1016,60 +1100,60 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Sequential Processing & The RNN Bottleneck) Tj
 ET
 0.6 0.65 0.75 rg
 BT
 /F1 30 Tf
-160 765 Td
-(Prior to Transformers, Recurrent Neural Networks \(RNNs/LSTMs\) processed text word-by-word sequentially.) Tj
+160 790 Td
+(Prior to Transformers, Recurrent Neural Networks \(RNNs/LSTMs\) processed text sequentially.) Tj
 ET
 0.08 0.07 0.08 rg
-160 480 1600 220 re f
+160 460 1600 260 re f
 0.5 0.25 0.25 RG
 1.5 w
-160 480 1600 220 re S
+160 460 1600 260 re S
 1 0.45 0.45 rg
 BT
 /F2 28 Tf
-200 635 Td
+205 665 Td
 (Problem 1: Vanishing Gradients & Catastrophic Forgetting) Tj
 ET
 0.85 0.88 0.92 rg
 BT
 /F1 24 Tf
-200 575 Td
+205 605 Td
 ('The author, whose books on distributed computing were translated into 40 languages, [was/were] honored.') Tj
 ET
 0.7 0.75 0.8 rg
 BT
 /F1 22 Tf
-200 525 Td
-(By compressing all prior history into a single fixed hidden state vector h_t, information degrades over distance.) Tj
+205 545 Td
+(By compressing entire history into a single fixed vector \(h_t\), earlier signals degrade exponentially.) Tj
 ET
 0.08 0.07 0.08 rg
-160 200 1600 220 re f
+160 160 1600 260 re f
 0.5 0.25 0.25 RG
 1.5 w
-160 200 1600 220 re S
+160 160 1600 260 re S
 1 0.45 0.45 rg
 BT
 /F2 28 Tf
-200 355 Td
-(Problem 2: No GPU Parallelization during Training) Tj
+205 365 Td
+(Problem 2: Lack of Parallel Training on GPUs) Tj
 ET
 0.85 0.88 0.92 rg
 BT
 /F1 24 Tf
-200 295 Td
-(Step t cannot compute until step t-1 completes. This created a hard wall preventing scale on massive clusters.) Tj
+205 305 Td
+(Step t cannot begin until step t-1 completes, creating an unavoidable hardware bottleneck.) Tj
 ET
 0.7 0.75 0.8 rg
 BT
 /F1 22 Tf
-200 245 Td
-(Result: Training on trillions of tokens was computationally intractable.) Tj
+205 245 Td
+(Result: Scaling models to trillions of training tokens was impossible with recurrent architectures.) Tj
 ET
 endstream
 endobj
@@ -1090,7 +1174,7 @@ endobj
 endobj
 27 0 obj
 <<
-  /Length 1716
+  /Length 1698
 >>
 stream
 0 0 0 rg
@@ -1099,130 +1183,130 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (The Transformer Paradigm: Self-Attention) Tj
 ET
 0.6 0.65 0.75 rg
 BT
 /F1 30 Tf
-160 765 Td
-(Vaswani et al. \(2017\) discarded recurrence entirely in favor of global pairwise Attention.) Tj
+160 790 Td
+(Vaswani et al. \(2017\) discarded recurrence in favor of global pairwise Self-Attention.) Tj
 ET
 0.06 0.07 0.09 rg
-160 220 500 500 re f
+160 180 500 560 re f
 0.25 0.35 0.5 RG
 1.5 w
-160 220 500 500 re S
+160 180 500 560 re S
 0.35 0.75 1 rg
 BT
 /F2 28 Tf
-190 660 Td
+195 675 Td
 (Global Receptive Field) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 580 Td
+195 595 Td
 (Every token attends to every) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 540 Td
+195 555 Td
 (other token simultaneously) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 500 Td
+195 515 Td
 (in O\(1\) path length,) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 460 Td
+195 475 Td
 (eliminating long-range) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 420 Td
+195 435 Td
 (memory loss.) Tj
 ET
 0.06 0.07 0.09 rg
-710 220 500 500 re f
+710 180 500 560 re f
 0.35 0.45 0.6 RG
 1.5 w
-710 220 500 500 re S
+710 180 500 560 re S
 0.4 0.85 1 rg
 BT
 /F2 28 Tf
-740 660 Td
+745 675 Td
 (Massive Parallelism) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 580 Td
+745 595 Td
 (Whole sequence matrices) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 540 Td
+745 555 Td
 (compute concurrently via) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 500 Td
+745 515 Td
 (matrix multiplications) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 460 Td
+745 475 Td
 (\(GEMM\) optimized for GPU) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 420 Td
+745 435 Td
 (tensor cores.) Tj
 ET
 0.06 0.07 0.09 rg
-1260 220 500 500 re f
+1260 180 500 560 re f
 0.45 0.3 0.65 RG
 1.5 w
-1260 220 500 500 re S
+1260 180 500 560 re S
 0.85 0.45 1 rg
 BT
 /F2 28 Tf
-1290 660 Td
+1295 675 Td
 (Dynamic Context) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 580 Td
+1295 595 Td
 (Token embeddings update) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 540 Td
+1295 555 Td
 (dynamically based on the) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 500 Td
+1295 515 Td
 (exact contextual meaning) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 460 Td
+1295 475 Td
 (of surrounding words.) Tj
 ET
 endstream
@@ -1244,7 +1328,7 @@ endobj
 endobj
 29 0 obj
 <<
-  /Length 916
+  /Length 1069
 >>
 stream
 0 0 0 rg
@@ -1253,53 +1337,59 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (How Attention Resolves Context) Tj
 ET
+0.6 0.65 0.75 rg
+BT
+/F1 30 Tf
+160 790 Td
+(Demonstrating how Self-Attention dynamically disambiguates pronouns based on surrounding context.) Tj
+ET
 0.07 0.08 0.1 rg
-160 480 1600 240 re f
+160 460 1600 260 re f
 0.25 0.35 0.5 RG
 1.5 w
-160 480 1600 240 re S
+160 460 1600 260 re S
 0.35 0.75 1 rg
 BT
-/F2 26 Tf
-200 655 Td
+/F2 28 Tf
+205 665 Td
 (Sentence A:) Tj
 ET
 0.92 0.94 0.98 rg
 BT
 /F1 28 Tf
-200 595 Td
+205 605 Td
 ('The animal did not cross the street because it was too tired.') Tj
 ET
-0.6 0.7 0.8 rg
+0.65 0.75 0.85 rg
 BT
-/F1 22 Tf
-200 535 Td
+/F1 23 Tf
+205 545 Td
 (--> Attention weights dynamically link 'it' with 'animal' based on the adjective 'tired'.) Tj
 ET
 0.07 0.08 0.1 rg
-160 180 1600 240 re f
+160 160 1600 260 re f
 0.35 0.25 0.45 RG
 1.5 w
-160 180 1600 240 re S
+160 160 1600 260 re S
 0.85 0.45 1 rg
 BT
-/F2 26 Tf
-200 355 Td
+/F2 28 Tf
+205 365 Td
 (Sentence B \(Single word change\):) Tj
 ET
 0.92 0.94 0.98 rg
 BT
 /F1 28 Tf
-200 295 Td
+205 305 Td
 ('The animal did not cross the street because it was too wide.') Tj
 ET
-0.6 0.7 0.8 rg
+0.65 0.75 0.85 rg
 BT
-/F1 22 Tf
-200 235 Td
+/F1 23 Tf
+205 245 Td
 (--> Attention weights instantly re-route 'it' to 'street' based on the spatial property 'wide'.) Tj
 ET
 endstream
@@ -1330,117 +1420,117 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (Autoregressive Large Language Models) Tj
 ET
 0.6 0.65 0.75 rg
 BT
 /F1 30 Tf
-160 765 Td
+160 790 Td
 (How simple next-token prediction gives rise to general-purpose intelligence.) Tj
 ET
 0.06 0.07 0.09 rg
-160 360 500 340 re f
+160 360 500 380 re f
 0.25 0.35 0.5 RG
 1.5 w
-160 360 500 340 re S
+160 360 500 380 re S
 0.35 0.75 1 rg
 BT
 /F2 28 Tf
-190 635 Td
+195 675 Td
 (1. Scaled Architecture) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 555 Td
+195 595 Td
 (Decoder-only Transformer) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 510 Td
+195 550 Td
 (stacks with billions to) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 465 Td
+195 505 Td
 (trillions of parameters.) Tj
 ET
 0.06 0.07 0.09 rg
-710 360 500 340 re f
+710 360 500 380 re f
 0.35 0.45 0.6 RG
 1.5 w
-710 360 500 340 re S
+710 360 500 380 re S
 0.4 0.85 1 rg
 BT
 /F2 28 Tf
-740 635 Td
+745 675 Td
 (2. Massive Pretraining) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 555 Td
+745 595 Td
 (Trained over trillions of) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 510 Td
+745 550 Td
 (tokens of code, books,) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 465 Td
+745 505 Td
 (and high-quality web data.) Tj
 ET
 0.06 0.07 0.09 rg
-1260 360 500 340 re f
+1260 360 500 380 re f
 0.45 0.3 0.65 RG
 1.5 w
-1260 360 500 340 re S
+1260 360 500 380 re S
 0.85 0.45 1 rg
 BT
 /F2 28 Tf
-1290 635 Td
+1295 675 Td
 (3. Objective Function) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 555 Td
+1295 595 Td
 (Max-likelihood next token) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 510 Td
+1295 550 Td
 (prediction: P\(w_t | w_<t\).) Tj
 ET
 0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 465 Td
+1295 505 Td
 (Forces deep world modeling.) Tj
 ET
 0.08 0.09 0.12 rg
-160 160 1600 150 re f
+160 160 1600 160 re f
 0.25 0.3 0.4 RG
 1.5 w
-160 160 1600 150 re S
+160 160 1600 160 re S
 0.92 0.95 1 rg
 BT
 /F2 24 Tf
-200 245 Td
+205 255 Td
 (Key Insight: To accurately predict the next word across human literature, the model must) Tj
 ET
 0.7 0.75 0.85 rg
 BT
 /F1 22 Tf
-200 200 Td
+205 210 Td
 (learn syntax, factual encyclopedic knowledge, mathematics, causal relations, and deductive logic.) Tj
 ET
 endstream
@@ -1462,7 +1552,7 @@ endobj
 endobj
 33 0 obj
 <<
-  /Length 1729
+  /Length 1819
 >>
 stream
 0 0 0 rg
@@ -1471,131 +1561,137 @@ f
 1 1 1 rg
 BT
 /F2 76 Tf
-160 840 Td
+160 860 Td
 (The Modern Frontier: 2024 - 2026) Tj
 ET
+0.6 0.65 0.75 rg
+BT
+/F1 30 Tf
+160 790 Td
+(Where the cutting edge of AI engineering and research is heading right now.) Tj
+ET
 0.06 0.07 0.09 rg
-160 220 500 520 re f
+160 180 500 560 re f
 0.25 0.35 0.5 RG
 1.5 w
-160 220 500 520 re S
+160 180 500 560 re S
 0.35 0.75 1 rg
 BT
 /F2 30 Tf
-190 670 Td
+195 680 Td
 (Native Multimodality) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 590 Td
+195 600 Td
 (- Unified token spaces for) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 545 Td
+195 555 Td
 (  text, vision, audio & code.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 490 Td
+195 500 Td
 (- Real-time speech-to-speech) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 445 Td
-(  and video understanding.) Tj
+195 455 Td
+(  and video comprehension.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-190 390 Td
+195 400 Td
 (- Cross-modal reasoning.) Tj
 ET
 0.06 0.07 0.09 rg
-710 220 500 520 re f
+710 180 500 560 re f
 0.35 0.45 0.6 RG
 1.5 w
-710 220 500 520 re S
+710 180 500 560 re S
 0.4 0.85 1 rg
 BT
 /F2 30 Tf
-740 670 Td
+745 680 Td
 (Test-Time Reasoning) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 590 Td
+745 600 Td
 (- Deliberative Chain-of-Thought) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 545 Td
+745 555 Td
 (  prior to final generation.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 490 Td
+745 500 Td
 (- Verifier-guided search) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 445 Td
+745 455 Td
 (  \(MCTS, RL verification\).) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-740 390 Td
-(- Massive gains on STEM & code.) Tj
+745 400 Td
+(- Major gains in math & code.) Tj
 ET
 0.06 0.07 0.09 rg
-1260 220 500 520 re f
+1260 180 500 560 re f
 0.45 0.3 0.65 RG
 1.5 w
-1260 220 500 520 re S
+1260 180 500 560 re S
 0.85 0.45 1 rg
 BT
 /F2 30 Tf
-1290 670 Td
+1295 680 Td
 (Autonomous Agents) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 590 Td
+1295 600 Td
 (- Moving from chatbots to) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 545 Td
-(  goal-directed action execution.) Tj
+1295 555 Td
+(  goal-directed actions.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 490 Td
-(- Tool use, API orchestration,) Tj
+1295 500 Td
+(- Tool use & orchestration.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 445 Td
-(  and persistent memory.) Tj
+1295 455 Td
+(- Persistent memory stores.) Tj
 ET
-0.75 0.8 0.85 rg
+0.8 0.85 0.9 rg
 BT
 /F1 22 Tf
-1290 390 Td
-(- Multi-agent collaborative graphs.) Tj
+1295 400 Td
+(- Multi-agent team graphs.) Tj
 ET
 endstream
 endobj
@@ -1654,37 +1750,37 @@ xref
 0000000634 00000 n 
 0000001104 00000 n 
 0000001290 00000 n 
-0000003076 00000 n 
-0000003264 00000 n 
-0000004746 00000 n 
-0000004934 00000 n 
-0000008239 00000 n 
-0000008427 00000 n 
-0000009904 00000 n 
-0000010092 00000 n 
-0000011222 00000 n 
-0000011410 00000 n 
-0000013122 00000 n 
-0000013310 00000 n 
-0000014742 00000 n 
-0000014930 00000 n 
-0000016268 00000 n 
-0000016456 00000 n 
-0000017748 00000 n 
-0000017936 00000 n 
-0000019707 00000 n 
-0000019895 00000 n 
-0000020865 00000 n 
-0000021053 00000 n 
-0000022834 00000 n 
-0000023022 00000 n 
-0000024806 00000 n 
-0000024994 00000 n 
+0000002719 00000 n 
+0000002907 00000 n 
+0000004516 00000 n 
+0000004704 00000 n 
+0000008461 00000 n 
+0000008649 00000 n 
+0000010117 00000 n 
+0000010305 00000 n 
+0000011577 00000 n 
+0000011765 00000 n 
+0000013606 00000 n 
+0000013794 00000 n 
+0000015222 00000 n 
+0000015410 00000 n 
+0000016743 00000 n 
+0000016931 00000 n 
+0000018203 00000 n 
+0000018391 00000 n 
+0000020144 00000 n 
+0000020332 00000 n 
+0000021456 00000 n 
+0000021644 00000 n 
+0000023425 00000 n 
+0000023613 00000 n 
+0000025487 00000 n 
+0000025675 00000 n 
 trailer
 <<
   /Size 36
   /Root 1 0 R
 >>
 startxref
-25373
+26054
 %%EOF
